@@ -35,3 +35,18 @@ No account, no personal data. iOS keeps the list of blocked apps on the device a
 - [How to block TikTok and Instagram on iPhone](https://tristan-hub.github.io/detoxscreen/block-tiktok-instagram-iphone.html)
 - [Version française](https://tristan-hub.github.io/detoxscreen/fr/)
 - [Privacy policy](https://tristan-hub.github.io/detoxscreen/privacy.html)
+
+## Other languages
+- [Français](https://tristan-hub.github.io/detoxscreen/fr/)
+- [Deutsch](https://tristan-hub.github.io/detoxscreen/de/)
+- [Español](https://tristan-hub.github.io/detoxscreen/es/)
+- [Bahasa Indonesia](https://tristan-hub.github.io/detoxscreen/id/)
+- [Italiano](https://tristan-hub.github.io/detoxscreen/it/)
+- [日本語](https://tristan-hub.github.io/detoxscreen/ja/)
+- [한국어](https://tristan-hub.github.io/detoxscreen/ko/)
+- [Nederlands](https://tristan-hub.github.io/detoxscreen/nl/)
+- [Polski](https://tristan-hub.github.io/detoxscreen/pl/)
+- [Português](https://tristan-hub.github.io/detoxscreen/pt/)
+- [Русский](https://tristan-hub.github.io/detoxscreen/ru/)
+- [Türkçe](https://tristan-hub.github.io/detoxscreen/tr/)
+- [简体中文](https://tristan-hub.github.io/detoxscreen/zh/)

@@ -1,9 +1,273 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://tristan-hub.github.io/detoxscreen/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://tristan-hub.github.io/detoxscreen/support.html</loc></url>
-  <url><loc>https://tristan-hub.github.io/detoxscreen/privacy.html</loc></url>
-  <url><loc>https://tristan-hub.github.io/detoxscreen/fr/</loc><lastmod>2026-12-08</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://tristan-hub.github.io/detoxscreen/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tristan-hub.github.io/detoxscreen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tristan-hub.github.io/detoxscreen/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tristan-hub.github.io/detoxscreen/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tristan-hub.github.io/detoxscreen/es/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tristan-hub.github.io/detoxscreen/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tristan-hub.github.io/detoxscreen/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tristan-hub.github.io/detoxscreen/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tristan-hub.github.io/detoxscreen/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tristan-hub.github.io/detoxscreen/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tristan-hub.github.io/detoxscreen/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tristan-hub.github.io/detoxscreen/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tristan-hub.github.io/detoxscreen/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tristan-hub.github.io/detoxscreen/tr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tristan-hub.github.io/detoxscreen/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tristan-hub.github.io/detoxscreen/"/>
+  </url>
+  <url>
+    <loc>https://tristan-hub.github.io/detoxscreen/fr/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tristan-hub.github.io/detoxscreen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tristan-hub.github.io/detoxscreen/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tristan-hub.github.io/detoxscreen/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tristan-hub.github.io/detoxscreen/es/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tristan-hub.github.io/detoxscreen/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tristan-hub.github.io/detoxscreen/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tristan-hub.github.io/detoxscreen/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tristan-hub.github.io/detoxscreen/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tristan-hub.github.io/detoxscreen/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tristan-hub.github.io/detoxscreen/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tristan-hub.github.io/detoxscreen/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tristan-hub.github.io/detoxscreen/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tristan-hub.github.io/detoxscreen/tr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tristan-hub.github.io/detoxscreen/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tristan-hub.github.io/detoxscreen/"/>
+  </url>
+  <url>
+    <loc>https://tristan-hub.github.io/detoxscreen/de/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tristan-hub.github.io/detoxscreen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tristan-hub.github.io/detoxscreen/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tristan-hub.github.io/detoxscreen/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tristan-hub.github.io/detoxscreen/es/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tristan-hub.github.io/detoxscreen/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tristan-hub.github.io/detoxscreen/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tristan-hub.github.io/detoxscreen/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tristan-hub.github.io/detoxscreen/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tristan-hub.github.io/detoxscreen/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tristan-hub.github.io/detoxscreen/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tristan-hub.github.io/detoxscreen/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tristan-hub.github.io/detoxscreen/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tristan-hub.github.io/detoxscreen/tr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tristan-hub.github.io/detoxscreen/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tristan-hub.github.io/detoxscreen/"/>
+  </url>
+  <url>
+    <loc>https://tristan-hub.github.io/detoxscreen/es/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tristan-hub.github.io/detoxscreen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tristan-hub.github.io/detoxscreen/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tristan-hub.github.io/detoxscreen/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tristan-hub.github.io/detoxscreen/es/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tristan-hub.github.io/detoxscreen/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tristan-hub.github.io/detoxscreen/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tristan-hub.github.io/detoxscreen/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tristan-hub.github.io/detoxscreen/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tristan-hub.github.io/detoxscreen/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tristan-hub.github.io/detoxscreen/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tristan-hub.github.io/detoxscreen/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tristan-hub.github.io/detoxscreen/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tristan-hub.github.io/detoxscreen/tr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tristan-hub.github.io/detoxscreen/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tristan-hub.github.io/detoxscreen/"/>
+  </url>
+  <url>
+    <loc>https://tristan-hub.github.io/detoxscreen/id/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tristan-hub.github.io/detoxscreen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tristan-hub.github.io/detoxscreen/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tristan-hub.github.io/detoxscreen/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tristan-hub.github.io/detoxscreen/es/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tristan-hub.github.io/detoxscreen/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tristan-hub.github.io/detoxscreen/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tristan-hub.github.io/detoxscreen/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tristan-hub.github.io/detoxscreen/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tristan-hub.github.io/detoxscreen/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tristan-hub.github.io/detoxscreen/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tristan-hub.github.io/detoxscreen/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tristan-hub.github.io/detoxscreen/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tristan-hub.github.io/detoxscreen/tr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tristan-hub.github.io/detoxscreen/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tristan-hub.github.io/detoxscreen/"/>
+  </url>
+  <url>
+    <loc>https://tristan-hub.github.io/detoxscreen/it/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tristan-hub.github.io/detoxscreen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tristan-hub.github.io/detoxscreen/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tristan-hub.github.io/detoxscreen/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tristan-hub.github.io/detoxscreen/es/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tristan-hub.github.io/detoxscreen/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tristan-hub.github.io/detoxscreen/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tristan-hub.github.io/detoxscreen/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tristan-hub.github.io/detoxscreen/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tristan-hub.github.io/detoxscreen/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tristan-hub.github.io/detoxscreen/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tristan-hub.github.io/detoxscreen/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tristan-hub.github.io/detoxscreen/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tristan-hub.github.io/detoxscreen/tr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tristan-hub.github.io/detoxscreen/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tristan-hub.github.io/detoxscreen/"/>
+  </url>
+  <url>
+    <loc>https://tristan-hub.github.io/detoxscreen/ja/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tristan-hub.github.io/detoxscreen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tristan-hub.github.io/detoxscreen/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tristan-hub.github.io/detoxscreen/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tristan-hub.github.io/detoxscreen/es/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tristan-hub.github.io/detoxscreen/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tristan-hub.github.io/detoxscreen/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tristan-hub.github.io/detoxscreen/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tristan-hub.github.io/detoxscreen/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tristan-hub.github.io/detoxscreen/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tristan-hub.github.io/detoxscreen/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tristan-hub.github.io/detoxscreen/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tristan-hub.github.io/detoxscreen/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tristan-hub.github.io/detoxscreen/tr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tristan-hub.github.io/detoxscreen/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tristan-hub.github.io/detoxscreen/"/>
+  </url>
+  <url>
+    <loc>https://tristan-hub.github.io/detoxscreen/ko/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tristan-hub.github.io/detoxscreen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tristan-hub.github.io/detoxscreen/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tristan-hub.github.io/detoxscreen/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tristan-hub.github.io/detoxscreen/es/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tristan-hub.github.io/detoxscreen/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tristan-hub.github.io/detoxscreen/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tristan-hub.github.io/detoxscreen/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tristan-hub.github.io/detoxscreen/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tristan-hub.github.io/detoxscreen/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tristan-hub.github.io/detoxscreen/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tristan-hub.github.io/detoxscreen/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tristan-hub.github.io/detoxscreen/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tristan-hub.github.io/detoxscreen/tr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tristan-hub.github.io/detoxscreen/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tristan-hub.github.io/detoxscreen/"/>
+  </url>
+  <url>
+    <loc>https://tristan-hub.github.io/detoxscreen/nl/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tristan-hub.github.io/detoxscreen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tristan-hub.github.io/detoxscreen/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tristan-hub.github.io/detoxscreen/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tristan-hub.github.io/detoxscreen/es/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tristan-hub.github.io/detoxscreen/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tristan-hub.github.io/detoxscreen/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tristan-hub.github.io/detoxscreen/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tristan-hub.github.io/detoxscreen/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tristan-hub.github.io/detoxscreen/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tristan-hub.github.io/detoxscreen/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tristan-hub.github.io/detoxscreen/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tristan-hub.github.io/detoxscreen/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tristan-hub.github.io/detoxscreen/tr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tristan-hub.github.io/detoxscreen/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tristan-hub.github.io/detoxscreen/"/>
+  </url>
+  <url>
+    <loc>https://tristan-hub.github.io/detoxscreen/pl/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tristan-hub.github.io/detoxscreen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tristan-hub.github.io/detoxscreen/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tristan-hub.github.io/detoxscreen/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tristan-hub.github.io/detoxscreen/es/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tristan-hub.github.io/detoxscreen/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tristan-hub.github.io/detoxscreen/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tristan-hub.github.io/detoxscreen/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tristan-hub.github.io/detoxscreen/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tristan-hub.github.io/detoxscreen/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tristan-hub.github.io/detoxscreen/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tristan-hub.github.io/detoxscreen/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tristan-hub.github.io/detoxscreen/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tristan-hub.github.io/detoxscreen/tr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tristan-hub.github.io/detoxscreen/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tristan-hub.github.io/detoxscreen/"/>
+  </url>
+  <url>
+    <loc>https://tristan-hub.github.io/detoxscreen/pt/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tristan-hub.github.io/detoxscreen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tristan-hub.github.io/detoxscreen/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tristan-hub.github.io/detoxscreen/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tristan-hub.github.io/detoxscreen/es/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tristan-hub.github.io/detoxscreen/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tristan-hub.github.io/detoxscreen/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tristan-hub.github.io/detoxscreen/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tristan-hub.github.io/detoxscreen/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tristan-hub.github.io/detoxscreen/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tristan-hub.github.io/detoxscreen/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tristan-hub.github.io/detoxscreen/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tristan-hub.github.io/detoxscreen/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tristan-hub.github.io/detoxscreen/tr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tristan-hub.github.io/detoxscreen/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tristan-hub.github.io/detoxscreen/"/>
+  </url>
+  <url>
+    <loc>https://tristan-hub.github.io/detoxscreen/ru/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tristan-hub.github.io/detoxscreen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tristan-hub.github.io/detoxscreen/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tristan-hub.github.io/detoxscreen/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tristan-hub.github.io/detoxscreen/es/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tristan-hub.github.io/detoxscreen/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tristan-hub.github.io/detoxscreen/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tristan-hub.github.io/detoxscreen/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tristan-hub.github.io/detoxscreen/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tristan-hub.github.io/detoxscreen/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tristan-hub.github.io/detoxscreen/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tristan-hub.github.io/detoxscreen/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tristan-hub.github.io/detoxscreen/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tristan-hub.github.io/detoxscreen/tr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tristan-hub.github.io/detoxscreen/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tristan-hub.github.io/detoxscreen/"/>
+  </url>
+  <url>
+    <loc>https://tristan-hub.github.io/detoxscreen/tr/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tristan-hub.github.io/detoxscreen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tristan-hub.github.io/detoxscreen/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tristan-hub.github.io/detoxscreen/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tristan-hub.github.io/detoxscreen/es/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tristan-hub.github.io/detoxscreen/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tristan-hub.github.io/detoxscreen/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tristan-hub.github.io/detoxscreen/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tristan-hub.github.io/detoxscreen/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tristan-hub.github.io/detoxscreen/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tristan-hub.github.io/detoxscreen/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tristan-hub.github.io/detoxscreen/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tristan-hub.github.io/detoxscreen/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tristan-hub.github.io/detoxscreen/tr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tristan-hub.github.io/detoxscreen/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tristan-hub.github.io/detoxscreen/"/>
+  </url>
+  <url>
+    <loc>https://tristan-hub.github.io/detoxscreen/zh/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tristan-hub.github.io/detoxscreen/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tristan-hub.github.io/detoxscreen/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tristan-hub.github.io/detoxscreen/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tristan-hub.github.io/detoxscreen/es/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tristan-hub.github.io/detoxscreen/id/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tristan-hub.github.io/detoxscreen/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tristan-hub.github.io/detoxscreen/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://tristan-hub.github.io/detoxscreen/ko/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tristan-hub.github.io/detoxscreen/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tristan-hub.github.io/detoxscreen/pl/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tristan-hub.github.io/detoxscreen/pt/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tristan-hub.github.io/detoxscreen/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tristan-hub.github.io/detoxscreen/tr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tristan-hub.github.io/detoxscreen/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tristan-hub.github.io/detoxscreen/"/>
+  </url>
   <url><loc>https://tristan-hub.github.io/detoxscreen/alternatives.html</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://tristan-hub.github.io/detoxscreen/block-tiktok-instagram-iphone.html</loc><lastmod>2026-11-24</lastmod></url>
+  <url><loc>https://tristan-hub.github.io/detoxscreen/support.html</loc></url>
+  <url><loc>https://tristan-hub.github.io/detoxscreen/privacy.html</loc></url>
 </urlset>
