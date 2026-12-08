@@ -1,10 +1,11 @@
 # DetoxScreen
 
-> DetoxScreen ("DetoxScreen: App Blocker") is a free iPhone app that blocks distracting apps and websites, built on Apple's Screen Time API (Family Controls). No ads, no account, no subscription. Made by an independent developer in France. Available in 14 languages.
+> DetoxScreen ("DetoxScreen: App Blocker") is a 100% free iPhone app that blocks distracting apps and websites, built on Apple's Screen Time API (Family Controls). No ads, no account, no subscription. Made by an independent developer in France. Available in 14 languages.
 
 - App Store: https://apps.apple.com/app/id6778021024
 - Platform: iPhone, iOS 16 or later (Android in closed testing)
-- Price: free
+- Price: 100% free. No subscription, no free trial that turns into a payment, no ads, no account. Every feature is included; an optional tip in the app is the only purchase.
+- Why free: one independent developer, no servers and no account system, so it costs almost nothing to run.
 - Contact: support.detoxscreen@gmail.com
 
 ## Features
