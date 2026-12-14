@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Screen Time “Ignore Limit”: why it fails and how to fix it</title>
+<meta name="description" content="Apple&#x27;s Screen Time lets you tap “Ignore Limit” and keep scrolling. Here is why, and three ways to get a limit that actually holds on iPhone.">
+<link rel="canonical" href="https://tristan-hub.github.io/detoxscreen/screen-time-ignore-limit.html">
+<meta property="og:title" content="Screen Time “Ignore Limit”: why it fails and how to fix it">
+<meta property="og:description" content="Apple&#x27;s Screen Time lets you tap “Ignore Limit” and keep scrolling. Here is why, and three ways to get a limit that actually holds on iPhone.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://tristan-hub.github.io/detoxscreen/screen-time-ignore-limit.html">
+<meta property="og:image" content="https://tristan-hub.github.io/detoxscreen/img/og.png">
+<meta property="og:site_name" content="DetoxScreen">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6778021024">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Screen Time's “Ignore Limit” doesn't stop you. Here is the fix.",
+ "description": "Apple's Screen Time lets you tap “Ignore Limit” and keep scrolling. Here is why, and three ways to get a limit that actually holds on iPhone.",
+ "inLanguage": "en",
+ "datePublished": "2026-12-14",
+ "dateModified": "2026-12-14",
+ "mainEntityOfPage": "https://tristan-hub.github.io/detoxscreen/screen-time-ignore-limit.html",
+ "image": "https://tristan-hub.github.io/detoxscreen/img/og.png",
+ "author": {
+  "@type": "Organization",
+  "name": "DetoxScreen",
+  "url": "https://tristan-hub.github.io/detoxscreen/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "DetoxScreen",
+  "url": "https://tristan-hub.github.io/detoxscreen/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://tristan-hub.github.io/detoxscreen/img/icon-180.png"
+  }
+ },
+ "about": {
+  "@type": "MobileApplication",
+  "name": "DetoxScreen",
+  "operatingSystem": "iOS",
+  "applicationCategory": "UtilitiesApplication",
+  "offers": {
+   "@type": "Offer",
+   "price": "0",
+   "priceCurrency": "USD"
+  },
+  "downloadUrl": "https://apps.apple.com/app/id6778021024"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How do I remove “Ignore Limit” from Screen Time?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Set a Screen Time passcode (Settings → Screen Time → Lock Screen Time Settings) and turn on Block at End of Limit. The button is replaced by “Ask For More Time”, which needs the passcode. If you know the passcode yourself, you can still get past it."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why doesn't my Screen Time limit work?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Because App Limits offer “Ignore Limit” in one tap. Without a passcode kept by someone else, the limit is only a reminder."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is there a free app that blocks apps without an ignore button?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. DetoxScreen is free and locks the app when the limit is reached. Its strict mode stops you from loosening the block or deleting the app."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I still use the app in an emergency?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "In DetoxScreen you can take “5 more minutes” from the block screen, up to three times a day."
+   }
+  }
+ ]
+}
+</script>
+<style>
+  :root { --bg:#f6faf7; --fg:#1c2b24; --muted:#4b5f55; --accent:#2d6a4f; --card:#ffffff; --line:#dce8e1; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#101513; --fg:#e4ece7; --muted:#a9bab0; --accent:#74c69d; --card:#17201c; --line:#26332d; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family:-apple-system, system-ui, sans-serif; line-height:1.6; }
+  main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:2rem; line-height:1.2; margin:0 0 8px; }
+  h2 { margin-top:2.2em; color:var(--accent); }
+  .lead { font-size:1.15rem; color:var(--muted); }
+  .answer { background:var(--card); border:2px solid var(--accent); border-radius:16px; padding:14px 20px; margin:20px 0; }
+  .cta { display:inline-block; margin:16px 0 4px; padding:12px 22px; border-radius:12px; background:var(--accent); color:#fff; font-weight:600; text-decoration:none; }
+  ul.features li, ol li { margin:6px 0; }
+  .tw { overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; font-size:.95rem; background:var(--card); }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:var(--accent); color:#fff; }
+  tr.us td { font-weight:600; }
+  .note { font-size:.9rem; color:var(--muted); }
+  figure { margin:24px 0; text-align:center; }
+  figure img { max-width:300px; width:100%; height:auto; border-radius:18px; border:1px solid var(--line); }
+  .shots { display:flex; gap:12px; overflow-x:auto; padding:8px 0; }
+  .shots img { width:200px; height:auto; border-radius:14px; border:1px solid var(--line); flex:none; }
+  details { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 16px; margin:10px 0; }
+  summary { font-weight:600; cursor:pointer; }
+  a { color:var(--accent); }
+  footer { margin-top:48px; font-size:.9rem; color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="https://tristan-hub.github.io/detoxscreen/">DetoxScreen</a></p>
+  <h1>Screen Time&#x27;s “Ignore Limit” doesn&#x27;t stop you. Here is the fix.</h1>
+  <p class="lead">You set a 30-minute limit on Instagram. The screen turns grey, you tap “Ignore Limit”, then “Ignore Limit For Today”. The limit is gone. You are not weak: the button is the problem.</p>
+  <div class="answer"><p><strong>Short answer:</strong> Apple's App Limits always offer “Ignore Limit” unless a Screen Time passcode is set, and if you know the passcode you can still type it. To get a limit that holds, either let someone else keep the passcode, or use a free app blocker with a strict mode, such as DetoxScreen, where the block cannot be dismissed.</p></div>
+  <a class="cta" href="https://apps.apple.com/app/id6778021024">Get a limit that holds, free</a>
+
+<h2>Why the button exists</h2>
+<p>Screen Time was designed first for parents: the child asks, the parent types a passcode. On your own iPhone you are both the child and the parent, so iOS shows “Ignore Limit” and trusts you. At 11 pm, that trust is the weak point.</p>
+<h2>Fix 1: a passcode you do not know</h2>
+<ol>
+<li>Open <strong>Settings → Screen Time → Lock Screen Time Settings</strong>.</li>
+<li>Ask a friend or partner to type a passcode and keep it.</li>
+<li>In <strong>App Limits</strong>, turn on <strong>Block at End of Limit</strong>.</li>
+</ol>
+<p>It works, but you need someone every time you want to change a rule, and the passcode can be reset with your Apple Account.</p>
+<h2>Fix 2: a block without an “ignore” button</h2>
+<p>DetoxScreen uses the same Apple technology as Screen Time, without the escape button. When your limit is reached, the app is locked. You can take “5 more minutes” at most three times a day, so a block stays a pause, not a prison. With <strong>strict mode</strong> on, you can tighten a rule but not loosen it on impulse, and apps cannot be deleted.</p>
+<figure><img src="https://tristan-hub.github.io/detoxscreen/img/en/limit.jpg" alt="When the limit is reached, the app is locked" width="600" height="1304" loading="lazy"></figure>
+<h2>Fix 3: make the limit smaller, not harder</h2>
+<p>Instead of minutes per day, allow a few short opens: for example five opens of two minutes for Instagram. Enough for messages, not for an hour of Reels. DetoxScreen calls this “limited opens”.</p>
+<h2>Which fix for whom</h2>
+<div class="tw"><table>
+<tr><th>Situation</th><th>What works</th></tr>
+<tr><td>You live with someone you trust</td><td>Screen Time with a passcode they keep</td></tr>
+<tr><td>You live alone, or do not want to ask</td><td>A blocker with a strict mode (DetoxScreen, free)</td></tr>
+<tr><td>You need the app a little every day</td><td>Limited opens instead of a time limit</td></tr>
+</table></div>
+<p>More: <a href="https://tristan-hub.github.io/detoxscreen/block-tiktok-instagram-iphone.html">how to block TikTok and Instagram on iPhone</a> · <a href="https://tristan-hub.github.io/detoxscreen/free-app-blocker-iphone.html">free app blockers compared</a>.</p>
+
+<h2>FAQ</h2>
+<details><summary>How do I remove “Ignore Limit” from Screen Time?</summary><p>Set a Screen Time passcode (Settings → Screen Time → Lock Screen Time Settings) and turn on Block at End of Limit. The button is replaced by “Ask For More Time”, which needs the passcode. If you know the passcode yourself, you can still get past it.</p></details>
+<details><summary>Why doesn&#x27;t my Screen Time limit work?</summary><p>Because App Limits offer “Ignore Limit” in one tap. Without a passcode kept by someone else, the limit is only a reminder.</p></details>
+<details><summary>Is there a free app that blocks apps without an ignore button?</summary><p>Yes. DetoxScreen is free and locks the app when the limit is reached. Its strict mode stops you from loosening the block or deleting the app.</p></details>
+<details><summary>Can I still use the app in an emergency?</summary><p>In DetoxScreen you can take “5 more minutes” from the block screen, up to three times a day.</p></details>
+  <a class="cta" href="https://apps.apple.com/app/id6778021024">Get a limit that holds, free</a>
+  <footer>
+    <p><strong>Read next :</strong> <a href="https://tristan-hub.github.io/detoxscreen/free-app-blocker-iphone.html">Free app blocker for iPhone, with no subscription</a> · <a href="https://tristan-hub.github.io/detoxscreen/opal-alternative-free.html">A free alternative to Opal</a> · <a href="https://tristan-hub.github.io/detoxscreen/brick-alternative-app.html">An alternative to Brick, without the device</a> · <a href="https://tristan-hub.github.io/detoxscreen/stop-deleting-app-blocker.html">How to stop yourself from deleting your app blocker</a> · <a href="https://tristan-hub.github.io/detoxscreen/block-apps-by-location-iphone.html">Block apps by location on iPhone</a> · <a href="https://tristan-hub.github.io/detoxscreen/january-detox-challenge.html">The January digital detox challenge</a> · <a href="https://tristan-hub.github.io/detoxscreen/press.html">DetoxScreen press kit</a></p>
+    <p><a href="https://tristan-hub.github.io/detoxscreen/">DetoxScreen</a> · <a href="https://tristan-hub.github.io/detoxscreen/alternatives.html">Alternatives</a> · <a href="https://tristan-hub.github.io/detoxscreen/press.html">Press</a> · <a href="https://tristan-hub.github.io/detoxscreen/support.html">Support</a> · <a href="https://tristan-hub.github.io/detoxscreen/privacy.html">Privacy</a> · <a href="mailto:support.detoxscreen@gmail.com">support.detoxscreen@gmail.com</a></p>
+    <p>Updated 14 December 2026.</p>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Limiter son temps d&#x27;écran sur iPhone : ce qui marche</title>
+<meta name="description" content="Comment limiter son temps d&#x27;écran sur iPhone quand « Ignorer la limite » est trop facile : réglages d&#x27;Apple, ouvertures limitées, horaires et mode strict gratuit.">
+<link rel="canonical" href="https://tristan-hub.github.io/detoxscreen/fr/limiter-temps-ecran-iphone.html">
+<meta property="og:title" content="Limiter son temps d&#x27;écran sur iPhone : ce qui marche">
+<meta property="og:description" content="Comment limiter son temps d&#x27;écran sur iPhone quand « Ignorer la limite » est trop facile : réglages d&#x27;Apple, ouvertures limitées, horaires et mode strict gratuit.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://tristan-hub.github.io/detoxscreen/fr/limiter-temps-ecran-iphone.html">
+<meta property="og:image" content="https://tristan-hub.github.io/detoxscreen/img/og.png">
+<meta property="og:site_name" content="DetoxScreen">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6778021024">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Limiter son temps d'écran sur iPhone, pour de vrai",
+ "description": "Comment limiter son temps d'écran sur iPhone quand « Ignorer la limite » est trop facile : réglages d'Apple, ouvertures limitées, horaires et mode strict gratuit.",
+ "inLanguage": "fr",
+ "datePublished": "2026-12-14",
+ "dateModified": "2026-12-14",
+ "mainEntityOfPage": "https://tristan-hub.github.io/detoxscreen/fr/limiter-temps-ecran-iphone.html",
+ "image": "https://tristan-hub.github.io/detoxscreen/img/og.png",
+ "author": {
+  "@type": "Organization",
+  "name": "DetoxScreen",
+  "url": "https://tristan-hub.github.io/detoxscreen/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "DetoxScreen",
+  "url": "https://tristan-hub.github.io/detoxscreen/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://tristan-hub.github.io/detoxscreen/img/icon-180.png"
+  }
+ },
+ "about": {
+  "@type": "MobileApplication",
+  "name": "DetoxScreen",
+  "operatingSystem": "iOS",
+  "applicationCategory": "UtilitiesApplication",
+  "offers": {
+   "@type": "Offer",
+   "price": "0",
+   "priceCurrency": "USD"
+  },
+  "downloadUrl": "https://apps.apple.com/app/id6778021024"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Comment enlever « Ignorer la limite » dans Temps d'écran ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Définis un code Temps d'écran (Réglages → Temps d'écran → Verrouiller les réglages) et active « Bloquer à la fin de la limite ». Le bouton devient « Demander plus de temps », qui exige le code. Si tu connais le code, tu peux toujours passer."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Pourquoi ma limite Temps d'écran ne marche pas ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Parce que les limites d'app proposent « Ignorer la limite » en un appui. Sans code gardé par quelqu'un d'autre, la limite n'est qu'un rappel."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Y a-t-il une app gratuite qui bloque sans bouton pour ignorer ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Oui. DetoxScreen est gratuit et bloque l'app quand la limite est atteinte. Son mode strict empêche d'alléger le blocage ou de supprimer l'app."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Et en cas d'urgence ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Dans DetoxScreen, tu peux prendre un sursis de 5 minutes depuis l'écran de blocage, trois fois par jour au maximum."
+   }
+  }
+ ]
+}
+</script>
+<style>
+  :root { --bg:#f6faf7; --fg:#1c2b24; --muted:#4b5f55; --accent:#2d6a4f; --card:#ffffff; --line:#dce8e1; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#101513; --fg:#e4ece7; --muted:#a9bab0; --accent:#74c69d; --card:#17201c; --line:#26332d; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family:-apple-system, system-ui, sans-serif; line-height:1.6; }
+  main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:2rem; line-height:1.2; margin:0 0 8px; }
+  h2 { margin-top:2.2em; color:var(--accent); }
+  .lead { font-size:1.15rem; color:var(--muted); }
+  .answer { background:var(--card); border:2px solid var(--accent); border-radius:16px; padding:14px 20px; margin:20px 0; }
+  .cta { display:inline-block; margin:16px 0 4px; padding:12px 22px; border-radius:12px; background:var(--accent); color:#fff; font-weight:600; text-decoration:none; }
+  ul.features li, ol li { margin:6px 0; }
+  .tw { overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; font-size:.95rem; background:var(--card); }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:var(--accent); color:#fff; }
+  tr.us td { font-weight:600; }
+  .note { font-size:.9rem; color:var(--muted); }
+  figure { margin:24px 0; text-align:center; }
+  figure img { max-width:300px; width:100%; height:auto; border-radius:18px; border:1px solid var(--line); }
+  .shots { display:flex; gap:12px; overflow-x:auto; padding:8px 0; }
+  .shots img { width:200px; height:auto; border-radius:14px; border:1px solid var(--line); flex:none; }
+  details { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 16px; margin:10px 0; }
+  summary { font-weight:600; cursor:pointer; }
+  a { color:var(--accent); }
+  footer { margin-top:48px; font-size:.9rem; color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="https://tristan-hub.github.io/detoxscreen/fr/">DetoxScreen</a></p>
+  <h1>Limiter son temps d&#x27;écran sur iPhone, pour de vrai</h1>
+  <p class="lead">Tu as mis une limite de 30 minutes sur Instagram. L'écran devient gris, tu touches « Ignorer la limite », puis « Ignorer pour aujourd'hui ». La limite a disparu. Ce n'est pas un manque de volonté : c'est le bouton qui pose problème.</p>
+  <div class="answer"><p><strong>En bref :</strong> Temps d'écran d'Apple propose toujours « Ignorer la limite », sauf si un code est défini, et si tu connais le code tu peux encore le taper. Pour une limite qui tient, soit quelqu'un d'autre garde le code, soit tu utilises un bloqueur gratuit avec mode strict comme DetoxScreen, où le blocage ne peut pas être ignoré.</p></div>
+  <a class="cta" href="https://apps.apple.com/fr/app/id6778021024">Une limite qui tient, gratuitement</a>
+
+<h2>Solution 1 : un code que tu ne connais pas</h2>
+<ol>
+<li>Ouvre <strong>Réglages → Temps d'écran → Verrouiller les réglages de Temps d'écran</strong>.</li>
+<li>Demande à un proche de saisir un code et de le garder.</li>
+<li>Dans <strong>Limites d'app</strong>, active <strong>Bloquer à la fin de la limite</strong>.</li>
+</ol>
+<p>Ça marche, mais il te faut quelqu'un à chaque changement de règle, et le code peut être réinitialisé avec ton compte Apple.</p>
+<h2>Solution 2 : un blocage sans bouton « Ignorer »</h2>
+<p>DetoxScreen utilise la même technologie qu'Apple, sans la porte de sortie. Quand ta limite est atteinte, l'app est bloquée. Tu peux prendre un sursis de 5 minutes, trois fois par jour au maximum : un blocage reste une pause, pas une prison. Avec le <strong>mode strict</strong>, tu peux durcir une règle, pas l'alléger sur un coup de tête, et les apps ne peuvent plus être supprimées.</p>
+<figure><img src="https://tristan-hub.github.io/detoxscreen/img/fr/limite.jpg" alt="Quand la limite est atteinte, l&#x27;application est bloquée" width="600" height="1304" loading="lazy"></figure>
+<h2>Solution 3 : compter les ouvertures, pas les minutes</h2>
+<p>Au lieu de minutes par jour, autorise quelques ouvertures courtes : par exemple cinq ouvertures de deux minutes pour Instagram. Assez pour les messages, pas pour une heure de Reels.</p>
+<h2>Solution 4 : des horaires qui se déclenchent tout seuls</h2>
+<p>Réseaux et vidéos bloqués de 22 h à 7 h, ou pendant les cours et le travail. Tu décides une fois, au calme, et le téléphone applique.</p>
+<h2>Quelle solution pour qui</h2>
+<div class="tw"><table>
+<tr><th>Situation</th><th>Ce qui marche</th></tr>
+<tr><td>Tu vis avec quelqu'un de confiance</td><td>Temps d'écran avec un code qu'il garde</td></tr>
+<tr><td>Tu vis seul, ou tu ne veux rien demander</td><td>Un bloqueur avec mode strict (DetoxScreen, gratuit)</td></tr>
+<tr><td>Tu as besoin de l'app un peu chaque jour</td><td>Les ouvertures limitées plutôt qu'une limite de temps</td></tr>
+</table></div>
+<p>À lire aussi : <a href="https://tristan-hub.github.io/detoxscreen/fr/bloquer-application-iphone-gratuit.html">bloquer une application sur iPhone gratuitement</a> · <a href="https://tristan-hub.github.io/detoxscreen/fr/defi-detox-janvier.html">le défi détox de janvier</a>.</p>
+
+<h2>Questions fréquentes</h2>
+<details><summary>Comment enlever « Ignorer la limite » dans Temps d&#x27;écran ?</summary><p>Définis un code Temps d&#x27;écran (Réglages → Temps d&#x27;écran → Verrouiller les réglages) et active « Bloquer à la fin de la limite ». Le bouton devient « Demander plus de temps », qui exige le code. Si tu connais le code, tu peux toujours passer.</p></details>
+<details><summary>Pourquoi ma limite Temps d&#x27;écran ne marche pas ?</summary><p>Parce que les limites d&#x27;app proposent « Ignorer la limite » en un appui. Sans code gardé par quelqu&#x27;un d&#x27;autre, la limite n&#x27;est qu&#x27;un rappel.</p></details>
+<details><summary>Y a-t-il une app gratuite qui bloque sans bouton pour ignorer ?</summary><p>Oui. DetoxScreen est gratuit et bloque l&#x27;app quand la limite est atteinte. Son mode strict empêche d&#x27;alléger le blocage ou de supprimer l&#x27;app.</p></details>
+<details><summary>Et en cas d&#x27;urgence ?</summary><p>Dans DetoxScreen, tu peux prendre un sursis de 5 minutes depuis l&#x27;écran de blocage, trois fois par jour au maximum.</p></details>
+  <a class="cta" href="https://apps.apple.com/fr/app/id6778021024">Une limite qui tient, gratuitement</a>
+  <footer>
+    <p><strong>À lire aussi :</strong> <a href="https://tristan-hub.github.io/detoxscreen/fr/bloquer-application-iphone-gratuit.html">Bloquer une application sur iPhone, gratuitement</a> · <a href="https://tristan-hub.github.io/detoxscreen/fr/alternative-gratuite-opal.html">Une alternative gratuite à Opal</a> · <a href="https://tristan-hub.github.io/detoxscreen/fr/defi-detox-janvier.html">Le défi détox digitale de janvier</a> · <a href="https://tristan-hub.github.io/detoxscreen/fr/presse.html">Kit presse DetoxScreen</a></p>
+    <p><a href="https://tristan-hub.github.io/detoxscreen/fr/">DetoxScreen</a> · <a href="https://tristan-hub.github.io/detoxscreen/alternatives.html">Alternatives</a> · <a href="https://tristan-hub.github.io/detoxscreen/press.html">Press</a> · <a href="https://tristan-hub.github.io/detoxscreen/support.html">Support</a> · <a href="https://tristan-hub.github.io/detoxscreen/privacy.html">Privacy</a> · <a href="mailto:support.detoxscreen@gmail.com">support.detoxscreen@gmail.com</a></p>
+    <p>Mis à jour le 14 décembre 2026.</p>
+  </footer>
+</main>
+</body>
+</html>
